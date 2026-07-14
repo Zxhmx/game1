@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.vite/
+work/
+*.log
+
+# The owner-supplied SWF remains outside this repository. Do not add originals
+# or unreviewed extraction output to production source control.
+reference/assets-raw/
+reference/quarantine/
+
