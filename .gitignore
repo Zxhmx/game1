@@ -3,10 +3,10 @@ dist/
 coverage/
 .vite/
 work/
+.worktrees/
 *.log
 
 # The owner-supplied SWF remains outside this repository. Do not add originals
 # or unreviewed extraction output to production source control.
 reference/assets-raw/
 reference/quarantine/
-
