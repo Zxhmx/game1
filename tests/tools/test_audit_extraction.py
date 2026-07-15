@@ -27,6 +27,14 @@ class ExtractionAuditTests(unittest.TestCase):
         self.assertEqual(report["blocked_files"], ["payload.exe"])
         self.assertEqual(report["external_references"], ["https://unknown.invalid/x"])
 
+    def test_reports_relative_legacy_service_paths(self):
+        with tempfile.TemporaryDirectory() as folder:
+            with open(os.path.join(folder, "frame.as"), "wb") as handle:
+                handle.write(b"loadVariables('./save/request_key.htm')")
+            report = audit_tree(folder)
+        self.assertTrue(report["passed"])
+        self.assertEqual(report["external_references"], ["./save/request_key.htm"])
+
 
 if __name__ == "__main__":
     unittest.main()

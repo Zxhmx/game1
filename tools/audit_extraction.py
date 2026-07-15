@@ -8,6 +8,7 @@ import re
 BLOCKED_EXTENSIONS = {".exe", ".dll", ".com", ".bat", ".cmd", ".ps1", ".msi", ".scr", ".jar"}
 TEXT_EXTENSIONS = {".as", ".txt", ".xml", ".json", ".html", ".htm", ".css", ".js"}
 URL_PATTERN = re.compile(rb"(?:https?|wss?)://[^\s\"'<>]+", re.IGNORECASE)
+LEGACY_PATH_PATTERN = re.compile(rb"\./(?:save|user|medals)/[A-Za-z0-9_./-]+", re.IGNORECASE)
 
 
 def audit_tree(root):
@@ -35,7 +36,8 @@ def audit_tree(root):
             if extension in BLOCKED_EXTENSIONS or content[:2] == b"MZ":
                 blocked.append(relative)
             if extension in TEXT_EXTENSIONS:
-                for match in URL_PATTERN.findall(content):
+                matches = URL_PATTERN.findall(content) + LEGACY_PATH_PATTERN.findall(content)
+                for match in matches:
                     value = match.decode("utf-8", "replace")
                     if value not in references:
                         references.append(value)
