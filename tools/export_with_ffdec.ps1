@@ -26,7 +26,7 @@ New-Item -ItemType Directory -Force -Path $target | Out-Null
 
 # This command performs local static export only. Keep the machine disconnected
 # while running it; never open or execute exported scripts.
-& java -jar $resolvedJar -cli -export script,image,sound,font,frame $target $resolvedSwf
+& java -jar $resolvedJar -config check.updates.enabled=false -cli -export script,image,sound,font,frame $target $resolvedSwf
 if ($LASTEXITCODE -ne 0) {
     throw "FFDec export failed with exit code $LASTEXITCODE"
 }
