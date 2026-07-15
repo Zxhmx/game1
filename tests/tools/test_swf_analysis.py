@@ -30,5 +30,36 @@ class HeaderTests(unittest.TestCase):
             parse_swf(minimal_fws(b"BAD"))
 
 
+def tag(code, payload=b""):
+    length = len(payload)
+    if length < 63:
+        return struct.pack("<H", (code << 6) | length) + payload
+    return struct.pack("<HI", (code << 6) | 63, length) + payload
+
+
+def swf_with_tags(tags):
+    body = b"\x08\x00" + struct.pack("<HH", 25 * 256, 2) + b"".join(tags)
+    return b"FWS" + bytes([9]) + struct.pack("<I", 8 + len(body)) + body
+
+
+class TagTests(unittest.TestCase):
+    def test_records_frame_labels_and_action_strings(self):
+        raw = swf_with_tags([
+            tag(43, b"game\x00"),
+            tag(12, b"SharedObject\x00./save/request_key.htm\x00"),
+            tag(1),
+            tag(0),
+        ])
+        result = parse_swf(raw)
+        self.assertEqual(result["frame_labels"], [{"frame": 1, "label": "game"}])
+        self.assertEqual(result["tag_counts"]["12"], 1)
+        self.assertIn("SharedObject", result["actionscript_strings"])
+        self.assertIn("./save/request_key.htm", result["external_indicators"])
+
+    def test_detects_as2_from_doaction_without_doabc(self):
+        result = parse_swf(swf_with_tags([tag(12, b"\x00"), tag(0)]))
+        self.assertEqual(result["actionscript_version"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()

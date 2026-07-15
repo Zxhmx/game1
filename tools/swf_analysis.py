@@ -1,3 +1,5 @@
+import collections
+import re
 import struct
 import zlib
 
@@ -27,6 +29,73 @@ def _signed(value, bits):
     return value - (1 << bits) if value & (1 << (bits - 1)) else value
 
 
+EXTERNAL_MARKERS = (
+    "http:", "https:", "www.", "request_key", "retrieve/",
+    "loadmovie", "loadvariables", "geturl", "socket", "externalinterface",
+)
+
+
+def _ascii_strings(payload):
+    return [item.decode("latin1") for item in re.findall(rb"[\x20-\x7e]{3,}", payload)]
+
+
+def _inventory(data, start):
+    counts = collections.Counter()
+    labels = []
+    action_strings = []
+    external = []
+    has_do_action = False
+    has_do_abc = False
+
+    def walk(buffer, position, end, root=False):
+        nonlocal has_do_action, has_do_abc
+        frame = 1
+        while position + 2 <= end:
+            header = struct.unpack_from("<H", buffer, position)[0]
+            position += 2
+            code, length = header >> 6, header & 63
+            if length == 63:
+                if position + 4 > end:
+                    raise SwfError("truncated long tag length")
+                length = struct.unpack_from("<I", buffer, position)[0]
+                position += 4
+            if position + length > end:
+                raise SwfError("tag payload exceeds container")
+            payload = buffer[position:position + length]
+            position += length
+            counts[str(code)] += 1
+            if code == 1:
+                frame += 1
+            elif code == 43 and root:
+                label = payload.split(b"\x00", 1)[0].decode("utf-8", "replace")
+                labels.append({"frame": frame, "label": label})
+            elif code in (12, 59):
+                has_do_action = True
+                for value in _ascii_strings(payload):
+                    if value not in action_strings:
+                        action_strings.append(value)
+                    lowered = value.lower()
+                    if any(marker in lowered for marker in EXTERNAL_MARKERS):
+                        if value not in external:
+                            external.append(value)
+            elif code == 82:
+                has_do_abc = True
+            elif code == 39 and length >= 4:
+                walk(payload, 4, len(payload), root=False)
+            if code == 0:
+                return
+
+    walk(data, start, len(data), root=True)
+    version = 3 if has_do_abc else (2 if has_do_action else None)
+    return {
+        "tag_counts": dict(sorted(counts.items(), key=lambda item: int(item[0]))),
+        "frame_labels": labels,
+        "actionscript_version": version,
+        "actionscript_strings": action_strings,
+        "external_indicators": external,
+    }
+
+
 def parse_swf(raw):
     if len(raw) < 8:
         raise SwfError("truncated SWF header")
@@ -49,7 +118,7 @@ def parse_swf(raw):
     if position + 4 > len(data):
         raise SwfError("truncated frame header")
     fps_raw, frame_count = struct.unpack_from("<HH", data, position)
-    return {
+    result = {
         "signature": signature.decode("ascii"),
         "swf_version": raw[3],
         "declared_length": struct.unpack_from("<I", raw, 4)[0],
@@ -61,6 +130,6 @@ def parse_swf(raw):
         ],
         "fps": fps_raw / 256.0,
         "frame_count": frame_count,
-        "tag_stream_offset": position + 4,
-        "_data": data,
     }
+    result.update(_inventory(data, position + 4))
+    return result
