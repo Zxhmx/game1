@@ -829,7 +829,7 @@ git commit -m "docs: specify evidence-backed original game behavior"
 - [ ] **Step 1: Run every automated test**
 
 ```powershell
-python -m unittest discover -s tests -p "test_*.py" -v
+python -m unittest discover -s tests -t . -p "test_*.py" -v
 ```
 
 Expected: all SWF parser and extraction-audit tests pass.
