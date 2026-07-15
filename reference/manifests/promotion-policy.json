@@ -1,0 +1,14 @@
+{
+  "promoted_script_count": 323,
+  "excluded_scripts": [
+    {
+      "path": "scripts/frame_109/DoAction.as",
+      "reason": "Contains legacy remote save request and key-handling logic; existence is recorded but implementation is not promoted."
+    },
+    {
+      "path": "scripts/frame_166/DoAction.as",
+      "reason": "Contains legacy account/medal authentication and cryptographic helper logic; existence is recorded but implementation is not promoted."
+    }
+  ],
+  "policy": "Only reviewed ActionScript reference text without legacy authentication implementation is promoted. Exported code is never production code."
+}

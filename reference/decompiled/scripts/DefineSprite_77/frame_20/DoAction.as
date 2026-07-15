@@ -1,0 +1,17 @@
+ATTAKsaveddata = SharedObject.getLocal("ATTAKsave");
+ATTAKsaveddata.data.p1UpKey = _root.p1UpKey;
+ATTAKsaveddata.data.p1DownKey = _root.p1DownKey;
+ATTAKsaveddata.data.p1LeftKey = _root.p1LeftKey;
+ATTAKsaveddata.data.p1RightKey = _root.p1RightKey;
+ATTAKsaveddata.data.p1ShootKey = _root.p1ShootKey;
+ATTAKsaveddata.data.p1PunchKey = _root.p1PunchKey;
+ATTAKsaveddata.data.p1ThrowKey = _root.p1ThrowKey;
+ATTAKsaveddata.data.p2UpKey = _root.p2UpKey;
+ATTAKsaveddata.data.p2DownKey = _root.p2DownKey;
+ATTAKsaveddata.data.p2LeftKey = _root.p2LeftKey;
+ATTAKsaveddata.data.p2RightKey = _root.p2RightKey;
+ATTAKsaveddata.data.p2ShootKey = _root.p2ShootKey;
+ATTAKsaveddata.data.p2PunchKey = _root.p2PunchKey;
+ATTAKsaveddata.data.p2ThrowKey = _root.p2ThrowKey;
+ATTAKsaveddata.data.p2ThrowKey = _root.p2ThrowKey;
+ATTAKsaveddata.data.saved = true;

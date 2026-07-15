@@ -2,6 +2,8 @@ node_modules/
 dist/
 coverage/
 .vite/
+__pycache__/
+*.pyc
 work/
 .worktrees/
 *.log

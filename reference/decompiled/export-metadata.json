@@ -1,0 +1,22 @@
+{
+  "source_name": "SuperAttack(超能力战士) right.swf",
+  "source_sha256": "E1FD511CB525D499143B407A700C3D8CB4D768CA1CA50F1557F44B0AF2AB1934",
+  "tool": "JPEXS Free Flash Decompiler",
+  "tool_version": "26.2.1",
+  "tool_sha256": "090AB695053AD94CBA6408574C7D7EEA20EC60B6AE789EE6056A23F45106762F",
+  "distribution_name": "ffdec_26.2.1.zip",
+  "distribution_sha256": "0333B56998A55BD83F4E0DEB678A811FCDC45607582B4F5DD438309C8C3AD5CE",
+  "distribution_url": "https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.2.1/ffdec_26.2.1.zip",
+  "network_controls": [
+    "FFDec check.updates.enabled=false",
+    "SWF content is parsed and exported but never executed",
+    "Legacy service endpoints are not requested"
+  ],
+  "export_kinds": [
+    "script",
+    "image",
+    "sound",
+    "font",
+    "frame"
+  ]
+}

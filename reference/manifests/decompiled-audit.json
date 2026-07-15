@@ -1,0 +1,1634 @@
+{
+  "blocked_files": [],
+  "external_references": [
+    "https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.2.1/ffdec_26.2.1.zip"
+  ],
+  "files": [
+    {
+      "bytes": 1170,
+      "path": "README.md",
+      "sha256": "B20B968BEC87FB5BDFE371D0361CB31F7D3D906538ABEBB37F61A477865AC259"
+    },
+    {
+      "bytes": 831,
+      "path": "export-metadata.json",
+      "sha256": "B703320023C6F039ADBF650F5C0D487BC54040F02801A611B6619315B7BCC9E9"
+    },
+    {
+      "bytes": 76,
+      "path": "scripts/DefineButton2_147/BUTTONCONDACTION on(release).as",
+      "sha256": "04D4AD490E2A58622EAE508964B30B18766C0198E49C2C9512A48CA28A5373D6"
+    },
+    {
+      "bytes": 165,
+      "path": "scripts/DefineButton2_151/BUTTONCONDACTION on(release).as",
+      "sha256": "AD33DB2BA0B198831DF966B2BFE31CA06752475B1995F3C375472FEF7280B629"
+    },
+    {
+      "bytes": 100,
+      "path": "scripts/DefineButton2_151/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "025DB70DC677FA0F07ABD7D23ACB30B0136E8273836207987D5CCC6F61F0D3D7"
+    },
+    {
+      "bytes": 165,
+      "path": "scripts/DefineButton2_152/BUTTONCONDACTION on(release).as",
+      "sha256": "1C1F176129255AB47A86BFE0C04AF6F2FAFC24419B936D5B4C758F8A663B346F"
+    },
+    {
+      "bytes": 100,
+      "path": "scripts/DefineButton2_152/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "28E4BF81DC62256A0390A1BFCCC6DE31E311AF8B03A6EB83A891BEAD369BAAA6"
+    },
+    {
+      "bytes": 165,
+      "path": "scripts/DefineButton2_153/BUTTONCONDACTION on(release).as",
+      "sha256": "F78E52E7B6BC08F8D1998362A914A891B370B856248CEBF7827A8ADE0FC4F02F"
+    },
+    {
+      "bytes": 100,
+      "path": "scripts/DefineButton2_153/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "423D00B20D9DF91E8ED60AC0DDF4CE1BB7332C9990C2A741AFA531661C94F749"
+    },
+    {
+      "bytes": 237,
+      "path": "scripts/DefineButton2_154/BUTTONCONDACTION on(release).as",
+      "sha256": "31032743F3D97876B64326BCD869847C3D2CB3A9C50B34F4C2F848A654D33D5D"
+    },
+    {
+      "bytes": 207,
+      "path": "scripts/DefineButton2_154/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "53FF30D7A9482B55943CA0D767C15112CFFE9D97790CE1ADA3ABF14D4E5D0BD8"
+    },
+    {
+      "bytes": 237,
+      "path": "scripts/DefineButton2_158/BUTTONCONDACTION on(release).as",
+      "sha256": "406CD365F40C8167F77D4DDEDF3A2D6B79C180ECD232705DB76326BAABF20C81"
+    },
+    {
+      "bytes": 207,
+      "path": "scripts/DefineButton2_158/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "0758A14C6C8DF3F755F9CDEB3EC8597C5E39341F557868A6E9DF18C0DDC8C44A"
+    },
+    {
+      "bytes": 237,
+      "path": "scripts/DefineButton2_159/BUTTONCONDACTION on(release).as",
+      "sha256": "0F871E19257A5E35E9FF84B8F1F94A48D72A44770ED32F55781A99D426B94238"
+    },
+    {
+      "bytes": 207,
+      "path": "scripts/DefineButton2_159/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "B6968B2C5CA00336FC237C86C6195625E76637DB7DD6FE0CB34A0F378F9C127B"
+    },
+    {
+      "bytes": 121,
+      "path": "scripts/DefineButton2_177/BUTTONCONDACTION on(release).as",
+      "sha256": "1944672824AD1D2AA9BD9719BA7699D056DCBDBAE7E0F394A36321E2C9C89565"
+    },
+    {
+      "bytes": 147,
+      "path": "scripts/DefineButton2_186/BUTTONCONDACTION on(release).as",
+      "sha256": "26D4AE437D1D466346EA13D510DB72E01D5C1E9AEF5B84118D16EBB18C6014D9"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineButton2_186/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "DA1A8F9214AD94FE301FD4DA70CCC0E832EB66987EE2F8F6F7C018F899299E58"
+    },
+    {
+      "bytes": 147,
+      "path": "scripts/DefineButton2_187/BUTTONCONDACTION on(release).as",
+      "sha256": "5DB345B2C6022913C59B15320608FBDD7070932D327A54F59EC3513E176B6192"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineButton2_187/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "66DA44F2AD3AB62908D5441C0EB7C260F700C771A9985B8B805E79DF4917942F"
+    },
+    {
+      "bytes": 147,
+      "path": "scripts/DefineButton2_188/BUTTONCONDACTION on(release).as",
+      "sha256": "3CAC1F16766FC3A400B848836A8E5B80BDBC78F90C47655B68D96BFA825C8FA0"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineButton2_188/BUTTONCONDACTION on(rollOver).as",
+      "sha256": "737604EF7D66D72F465F75143EBB6D4B1EC39F2D0BB431815FDE9B5C1F25EDCF"
+    },
+    {
+      "bytes": 168,
+      "path": "scripts/DefineButton2_548/BUTTONCONDACTION on(release).as",
+      "sha256": "3B4F917D2BAEC6AC8BF94CF05440FBFDFFE5EB180A74F90F2A10D2C5D73222E8"
+    },
+    {
+      "bytes": 121,
+      "path": "scripts/DefineButton2_86/BUTTONCONDACTION on(release).as",
+      "sha256": "1944672824AD1D2AA9BD9719BA7699D056DCBDBAE7E0F394A36321E2C9C89565"
+    },
+    {
+      "bytes": 465,
+      "path": "scripts/DefineSprite_136/frame_1/DoAction.as",
+      "sha256": "D64FB3898513BAB9ADA5573F1C933524320F3E5D1D8FEFAF1C0D6CA86BF1AB90"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_137/frame_29/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_14/frame_11/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 28,
+      "path": "scripts/DefineSprite_14/frame_23/DoAction.as",
+      "sha256": "95B9133509764FCC15AD3295834146D1D193E97C85BF2EA8D0001DB3518FCA42"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_141/frame_35/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 60,
+      "path": "scripts/DefineSprite_148/frame_1/PlaceObject2_118_28/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "DE7FB4789FD64262B6114188E9D0F1D61442EC0AAB26FBD58E4185A538A4A70D"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/DefineSprite_148/frame_20/DoAction.as",
+      "sha256": "1DC66E25B1E374F5DF41AA39043F907283CD3044EB8DFF12697EB0AEEBB7BB41"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_148/frame_47/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 88,
+      "path": "scripts/DefineSprite_148/frame_60/DoAction.as",
+      "sha256": "A592EE4B0F1B9653997212A33D35C854DD814AA22A036FCDCE3F0E2B54376DC7"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/DefineSprite_148/frame_60/DoAction_2.as",
+      "sha256": "1DC66E25B1E374F5DF41AA39043F907283CD3044EB8DFF12697EB0AEEBB7BB41"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_169/frame_11/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_174/frame_11/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_175/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 65,
+      "path": "scripts/DefineSprite_176/frame_1/PlaceObject2_164_16/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "C6A5D244407F65482E60762335006D52C1F88099F700DB48EDDE50D0CECC9193"
+    },
+    {
+      "bytes": 117,
+      "path": "scripts/DefineSprite_176/frame_1/PlaceObject2_175_20/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "B8F58F4FA0C130FCD7B57A4BF4978EC99EC4AAC43F41EC96AB43ABAFF42E5B2D"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_178/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_181/frame_10/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_183/frame_10/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_184/frame_10/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_185/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_201/frame_20/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_247/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 52,
+      "path": "scripts/DefineSprite_248/frame_1/PlaceObject2_247_1/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "529CD888804EB42C6228F3E7CACFE2F2D36F0BFF73F865BF2A26084C67F46531"
+    },
+    {
+      "bytes": 24,
+      "path": "scripts/DefineSprite_249/frame_1/DoAction.as",
+      "sha256": "59650E6663257206B21EDFF3E9D40E3650A527537452E6729A86A7E64305D80A"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_254/frame_11/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_255/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_266/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_266/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_272/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_272/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_278/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_278/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_286/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_286/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_29/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_294/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_294/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_300/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_300/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_306/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_306/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_312/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_312/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_318/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_318/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_325/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_325/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_333/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_333/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 213,
+      "path": "scripts/DefineSprite_334/frame_1/PlaceObject2_333_1/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "C5219D86A15D58A6C56E8ED322902D0F9F5A2FAC346B2849E55123F6991E306E"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_342/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_342/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_349/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_349/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_356/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_356/frame_2/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_356/frame_3/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_356/frame_5/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 151,
+      "path": "scripts/DefineSprite_362/frame_1/DoAction.as",
+      "sha256": "B4EE102C6AACDC4EAFCBFF9630261E1A7E1EC2FD7A52FFA4767D771F5F532611"
+    },
+    {
+      "bytes": 189,
+      "path": "scripts/DefineSprite_362/frame_1/PlaceObject2_342_3/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "D23C6D093A2CE8DA3386A3923EB6B43A2E856A11694E629DECC4A47EAD0EA963"
+    },
+    {
+      "bytes": 189,
+      "path": "scripts/DefineSprite_362/frame_1/PlaceObject2_349_6/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "D23C6D093A2CE8DA3386A3923EB6B43A2E856A11694E629DECC4A47EAD0EA963"
+    },
+    {
+      "bytes": 17,
+      "path": "scripts/DefineSprite_362/frame_13/DoAction.as",
+      "sha256": "35053F002C5674B71A6B615AE0D190871A1A56AD1C185AF6CD86771BBCDE532C"
+    },
+    {
+      "bytes": 17,
+      "path": "scripts/DefineSprite_381/frame_17/DoAction.as",
+      "sha256": "F9D3C6287C9B3FDFF5719670E86A013B031FE7225BA36987053308EA0B91A241"
+    },
+    {
+      "bytes": 104,
+      "path": "scripts/DefineSprite_382/frame_1/DoAction.as",
+      "sha256": "90A3E901ABFCF4807AA6822370EDFA965B4A0A59830B399DA390439CDDBE69B9"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_266_1/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_272_3/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_278_5/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_286_7/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_294_9/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_300_12/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_306_14/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_312_16/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_318_18/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_325_20/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 189,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_342_24/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "D23C6D093A2CE8DA3386A3923EB6B43A2E856A11694E629DECC4A47EAD0EA963"
+    },
+    {
+      "bytes": 189,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_349_27/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "D23C6D093A2CE8DA3386A3923EB6B43A2E856A11694E629DECC4A47EAD0EA963"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/DefineSprite_382/frame_1/PlaceObject2_356_29/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "B75186C463182086E680891C2ADBEA8646D8D71BFB509143F5D10C07CCC29206"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_102/DoAction.as",
+      "sha256": "9FFD899EC3620078BC3EADD55CA242D2CBFD1731055D287805CE78A3CF09375D"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_110/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_120/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 33,
+      "path": "scripts/DefineSprite_382/frame_126/DoAction.as",
+      "sha256": "AD35C7D283DB0D5B46BC24CA4B137A1C1525AF48314849DC83D5306ACC744026"
+    },
+    {
+      "bytes": 129,
+      "path": "scripts/DefineSprite_382/frame_13/DoAction.as",
+      "sha256": "6AF3A4D029523C5C69BB0ABF11ECE4C153EC6099B30FBA7BD2FEAAE9E1E3621F"
+    },
+    {
+      "bytes": 33,
+      "path": "scripts/DefineSprite_382/frame_134/DoAction.as",
+      "sha256": "AD35C7D283DB0D5B46BC24CA4B137A1C1525AF48314849DC83D5306ACC744026"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_138/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 34,
+      "path": "scripts/DefineSprite_382/frame_150/DoAction.as",
+      "sha256": "DAC21790E2D307955F04A2944ED71C386F03E3183C60A9F2D744513B5391F31D"
+    },
+    {
+      "bytes": 189,
+      "path": "scripts/DefineSprite_382/frame_151/PlaceObject2_342_24/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "D23C6D093A2CE8DA3386A3923EB6B43A2E856A11694E629DECC4A47EAD0EA963"
+    },
+    {
+      "bytes": 189,
+      "path": "scripts/DefineSprite_382/frame_151/PlaceObject2_349_27/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "D23C6D093A2CE8DA3386A3923EB6B43A2E856A11694E629DECC4A47EAD0EA963"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_159/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_168/DoAction.as",
+      "sha256": "9FFD899EC3620078BC3EADD55CA242D2CBFD1731055D287805CE78A3CF09375D"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_382/frame_175/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_382/frame_180/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 17,
+      "path": "scripts/DefineSprite_382/frame_190/DoAction.as",
+      "sha256": "7E1B5714D1810265F312CD677AF1055E4D5D494010AE462EF4839E77DEA49E13"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_3/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 34,
+      "path": "scripts/DefineSprite_382/frame_33/DoAction.as",
+      "sha256": "BCA8026B3A7F8B11F963C67CB9B50C9A4A50E7B59412BBBAE271DF0A18B1A332"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_40/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_62/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_382/frame_85/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_89/DoAction.as",
+      "sha256": "95A6B66C1C1AC717E0789798160FBE4AFB2DA0FBAF32B43D69AF76F401600398"
+    },
+    {
+      "bytes": 31,
+      "path": "scripts/DefineSprite_382/frame_93/DoAction.as",
+      "sha256": "9FFD899EC3620078BC3EADD55CA242D2CBFD1731055D287805CE78A3CF09375D"
+    },
+    {
+      "bytes": 24,
+      "path": "scripts/DefineSprite_387/frame_29/DoAction.as",
+      "sha256": "FD9708DC7BC73671432BD69C85AB1DEFC5AD1CA84CEF3A10A41925169BE20344"
+    },
+    {
+      "bytes": 24,
+      "path": "scripts/DefineSprite_391/frame_41/DoAction.as",
+      "sha256": "FD9708DC7BC73671432BD69C85AB1DEFC5AD1CA84CEF3A10A41925169BE20344"
+    },
+    {
+      "bytes": 17,
+      "path": "scripts/DefineSprite_395/frame_18/DoAction.as",
+      "sha256": "7E745CFF7100B0947034B09F5B7084279EB3B8FF656BD9B94680C1900FF17F6C"
+    },
+    {
+      "bytes": 24,
+      "path": "scripts/DefineSprite_398/frame_9/DoAction.as",
+      "sha256": "FD9708DC7BC73671432BD69C85AB1DEFC5AD1CA84CEF3A10A41925169BE20344"
+    },
+    {
+      "bytes": 80,
+      "path": "scripts/DefineSprite_408/frame_9/DoAction.as",
+      "sha256": "0F93BF8CB0D53AF6DA284A14164D009DC9C8D6FEA15D664B9F8D3ED8283A6E72"
+    },
+    {
+      "bytes": 415,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_387_1/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "D99FF1CD611509F9EF5BC826703DF4B56B0620A66E545FA65F13BBD5A0487574"
+    },
+    {
+      "bytes": 83,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_387_1/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "7898AC6514A4761D6C94FB28CDEE5F266899D5E5CBC879FA507E8ED63DED9C5A"
+    },
+    {
+      "bytes": 121,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_387_1/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "1CEC5A815479229B1DBD549951D363C9232DD6023CACACB092F28754BBD37F94"
+    },
+    {
+      "bytes": 1748,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_395_5/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "3F0A011E23F571E00B563B577616E8355766DC496FF23983CFE763895EE2E614"
+    },
+    {
+      "bytes": 321,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_395_5/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "FFF3D604AF198D1F14CE1A4D5D7D1ADD3F9187B2100D13218502EF5F06FB2CB2"
+    },
+    {
+      "bytes": 122,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_395_5/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "BB9C290B61C116946B936C0D6A0074D2BAFB950368D583EA1F97855A6B74EF5F"
+    },
+    {
+      "bytes": 1425,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_410_12/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "A245882896FCA8497987EA61CD1CEF24B522EC0840C9CCAA569AC1B806D26240"
+    },
+    {
+      "bytes": 116,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_410_12/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "4366347ED4DC2507558AA2640EEF4772FAE52BA2E2857F75FEF70F85EBD96491"
+    },
+    {
+      "bytes": 120,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_410_12/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "20E4D10B8D01DF92132D09921BF23EC938F201DE29EEEE33FB9194F9996A7FBB"
+    },
+    {
+      "bytes": 632,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_417_21/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F412C6D23577173134697F4DE7CA20AEB696069C33941C48FCFDB878FDC89BF4"
+    },
+    {
+      "bytes": 632,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_417_23/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "AC27F94B4083C4599C2CA5F7F0DD4EB23BC660F188E4772F0674FD893F87A206"
+    },
+    {
+      "bytes": 396,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_428_25/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "2AD3D98DB5028FC31E7524560EAE8C7E9CE517405D38FAFE1861BF155CD199D8"
+    },
+    {
+      "bytes": 243,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_428_25/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "D4133252B60AEDEA7D7F1C9FD7DCDA6F1E13DD0F62A609BB4F25E79606D757AD"
+    },
+    {
+      "bytes": 88,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_430_29/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F1B293CA1DAD0BE87EF4EC1CF16CE6297AA95BCCF3C19F1BE9A81E38206CBA1D"
+    },
+    {
+      "bytes": 159,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_430_29/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F4CA1632CAD538116A8C3AC29A45F0AA044C9017683DC3A3D433E0DCEF0FF2F"
+    },
+    {
+      "bytes": 88,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_432_34/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F1B293CA1DAD0BE87EF4EC1CF16CE6297AA95BCCF3C19F1BE9A81E38206CBA1D"
+    },
+    {
+      "bytes": 159,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject2_432_34/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "13F4A03D7B6F4179EC0FE97B1AFDD2BE48251D5FCC3C02D4F9D34C46503B9543"
+    },
+    {
+      "bytes": 172,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_391_3/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "6CD5A5E1EB61C0322A109585C96AF3A56012AF7F25E2C694305DB0A6F1D1FDD2"
+    },
+    {
+      "bytes": 1582,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_395_14/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "5FB8E46E40E286A3FC1346E5002FBB64904C8C5C1C3C49EBF07FBEFD46F1A162"
+    },
+    {
+      "bytes": 324,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_395_14/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "3F4BF912C9AC274A5B64084AF85727934776B61923C664C05A6AC26D87CDA937"
+    },
+    {
+      "bytes": 123,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_395_14/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "25F3AB77B7365184A19A7BCBB0C019855A3A85532A9477090AAE360457AF1226"
+    },
+    {
+      "bytes": 1658,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_395_31/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "6095C39A36179D4A36B3601C67852804764512DF132C853AB3423B9DAE63670F"
+    },
+    {
+      "bytes": 401,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_395_31/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "7055B1E00D2ADBD2F5263A75B0FE236DF914550E294EE49B9407F7800B08501C"
+    },
+    {
+      "bytes": 137,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_398_17/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "C64608783A31A3B5D19E7EBC7E8CC9DF629D874BFBD9FC20EBC6300A6735ACCE"
+    },
+    {
+      "bytes": 136,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_398_8/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "CF64CE16856A21DF744E1BC916A31F520211A354AE5F3236362E458656BDCA7B"
+    },
+    {
+      "bytes": 137,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_408_10/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "58F894FBF63F3F56249F56E415687E802B0DB59AFF56EB9FCCE8DE2423549BD9"
+    },
+    {
+      "bytes": 731,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_414_19/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "38781A7AFE53685ABCB3BF51633554EED61AC0298B1FB367FD7C8AC97D24556C"
+    },
+    {
+      "bytes": 148,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_414_19/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "FE0EDB1207804DD2994F44C339E296B9FF62859C743210B9D282EB70CEA81BAE"
+    },
+    {
+      "bytes": 123,
+      "path": "scripts/DefineSprite_433/frame_1/PlaceObject3_414_19/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "7D33D94A39E3F0BC60DC06B41D8C88147E06AE0D1BBB81F4341CD8788D974E9F"
+    },
+    {
+      "bytes": 24,
+      "path": "scripts/DefineSprite_446/frame_1/DoAction.as",
+      "sha256": "59650E6663257206B21EDFF3E9D40E3650A527537452E6729A86A7E64305D80A"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_459/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_459/frame_46/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 24,
+      "path": "scripts/DefineSprite_470/frame_1/DoAction.as",
+      "sha256": "59650E6663257206B21EDFF3E9D40E3650A527537452E6729A86A7E64305D80A"
+    },
+    {
+      "bytes": 15,
+      "path": "scripts/DefineSprite_475/frame_1/DoAction.as",
+      "sha256": "1429861553E273E0CE6CA161157ACC0FBE9FE768F9534A97F539D69B0679FA54"
+    },
+    {
+      "bytes": 41032,
+      "path": "scripts/DefineSprite_475/frame_1/DoAction_2.as",
+      "sha256": "2B8B6FCBABE3AF97147139FFEE090D5B8D98FE2540F933B0036CFDE66F355FAC"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1133/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1133/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1135/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1135/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1137/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1137/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1139/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1139/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1141/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1141/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1143/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1143/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1145/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1145/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1147/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1147/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1149/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_260_1149/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 189,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_433_1155/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "C84648FC953D4D14D60DCE2EE472754263CFEB8C101576DB00F3103756725131"
+    },
+    {
+      "bytes": 75,
+      "path": "scripts/DefineSprite_475/frame_1/PlaceObject2_433_1155/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "571BC903D4C2EF7E300EA7DD2DA8807BD48B690572CEB61B109E2EE510BBFBC3"
+    },
+    {
+      "bytes": 155,
+      "path": "scripts/DefineSprite_475/frame_2/DoAction.as",
+      "sha256": "378DA366A7C6B9883EE28251A0A26EB9FF9B33D437C06CA83E08E8BA7D023437"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1137/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1137/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1139/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1139/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1141/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1141/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1143/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1143/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1145/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1145/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1147/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1147/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1149/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_2/PlaceObject2_462_1149/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 140,
+      "path": "scripts/DefineSprite_475/frame_3/DoAction.as",
+      "sha256": "E07301B69C501A0891712B7E975DEA8C7447A8A2217E0FEA982BF9ED46B94C78"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_24/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_24/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_24/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "4D20D4C286A6373685AD92E540A132C2C9CDCFD06AEADBEF98619E744D38B152"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_26/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_26/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_26/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "4D20D4C286A6373685AD92E540A132C2C9CDCFD06AEADBEF98619E744D38B152"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_28/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_28/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_28/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "4D20D4C286A6373685AD92E540A132C2C9CDCFD06AEADBEF98619E744D38B152"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_30/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_30/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_30/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "4D20D4C286A6373685AD92E540A132C2C9CDCFD06AEADBEF98619E744D38B152"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_32/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_32/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_32/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "4D20D4C286A6373685AD92E540A132C2C9CDCFD06AEADBEF98619E744D38B152"
+    },
+    {
+      "bytes": 5448,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_34/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F626D717B5C8FCBBA0FCDCB5B67500A9FF1E6F2B97FAB61A2A3503000F9F88A3"
+    },
+    {
+      "bytes": 275,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_34/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "1F78CDBA003FC5CE76C9FFCFEE7974B7416272F51647D08D4957D39352D2DDF6"
+    },
+    {
+      "bytes": 57,
+      "path": "scripts/DefineSprite_475/frame_3/PlaceObject3_474_34/CLIPACTIONRECORD onClipEvent(load)_2.as",
+      "sha256": "4D20D4C286A6373685AD92E540A132C2C9CDCFD06AEADBEF98619E744D38B152"
+    },
+    {
+      "bytes": 150,
+      "path": "scripts/DefineSprite_485/frame_1/PlaceObject2_481_4/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "89B5168D90AE60B03A2E5C420F87F8778FD1EDEE351D17A0F8F869FFF511AB2B"
+    },
+    {
+      "bytes": 40,
+      "path": "scripts/DefineSprite_485/frame_1/PlaceObject2_481_4/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "A2861DF107C4265827237DDF261EE37CF202B0E71042CB1D0C9C7F3B4A86A476"
+    },
+    {
+      "bytes": 148,
+      "path": "scripts/DefineSprite_485/frame_1/PlaceObject3_483_6/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "CC0351A79DB33B45B07C056AD84DD98BCB8DDDBEA05DF0F79FF1D20A8D90EE35"
+    },
+    {
+      "bytes": 40,
+      "path": "scripts/DefineSprite_485/frame_1/PlaceObject3_483_6/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "A2861DF107C4265827237DDF261EE37CF202B0E71042CB1D0C9C7F3B4A86A476"
+    },
+    {
+      "bytes": 146,
+      "path": "scripts/DefineSprite_489/frame_1/PlaceObject2_481_4/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "14D9A37AA111BF29D9AD9FB2472924DE836B9BE6E5ED36C768D54B8385088C53"
+    },
+    {
+      "bytes": 40,
+      "path": "scripts/DefineSprite_489/frame_1/PlaceObject2_481_4/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "A2861DF107C4265827237DDF261EE37CF202B0E71042CB1D0C9C7F3B4A86A476"
+    },
+    {
+      "bytes": 144,
+      "path": "scripts/DefineSprite_489/frame_1/PlaceObject2_483_6/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "8BF960F47C71D6F5FFCABE706A74E7B7FB0C1B807D77DCC5369533C2BAE16904"
+    },
+    {
+      "bytes": 40,
+      "path": "scripts/DefineSprite_489/frame_1/PlaceObject2_483_6/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "A2861DF107C4265827237DDF261EE37CF202B0E71042CB1D0C9C7F3B4A86A476"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_500/frame_33/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 34,
+      "path": "scripts/DefineSprite_502/frame_33/DoAction.as",
+      "sha256": "905A80152030EB22F9F7EA555A9BCEADBCA640869748542100EB3CD6FB01C3E2"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_503/frame_360/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_505/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_511/frame_11/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_511/frame_75/DoAction.as",
+      "sha256": "71891AFE21CF6C9DEFDFEA68188DE034A799D4C9B30A37B93BC9AA8CF0D1742C"
+    },
+    {
+      "bytes": 87,
+      "path": "scripts/DefineSprite_512/frame_1/PlaceObject2_505_21/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "3B9830BFA44536ED9C491B58C8476A3ACD17770287C84C297571B02FE79E3FAD"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/DefineSprite_512/frame_1/PlaceObject2_77_25/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "08A9E3B4125E2F91756214CDD3C9682547FE588D7061604E07418B4525E426DE"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_547/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 153,
+      "path": "scripts/DefineSprite_547/frame_2/DoAction.as",
+      "sha256": "69EEEEAD2D073CF347FD19052227BC49783E5D6D84471D84D080F55E247DB983"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_6/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_6/frame_15/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_6/frame_2/DoAction.as",
+      "sha256": "DEF945151F8EF0B76625EF9E76FDB08C9CA249C12F1068D4090861A554BFA155"
+    },
+    {
+      "bytes": 17,
+      "path": "scripts/DefineSprite_6/frame_2/PlaceObject2_5_2/CLIPACTIONRECORD on(release).as",
+      "sha256": "95389724980C992756889A77C72A850EF4AF0F0C56CEA3BDB06E960A6BD566F2"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_63/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 49,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_36_1/CLIPACTIONRECORD on(release).as",
+      "sha256": "187A176E327322875FFCAAA7D9442479F3EB8C2712A9219E2922540E538C752E"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_36_1/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "E36EE87DF39DE14592E036F0CED6C1EF584F73C7B2FBBF90312430E59EBE97DE"
+    },
+    {
+      "bytes": 39,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_51_11/CLIPACTIONRECORD on(release).as",
+      "sha256": "F7C01BA42E3683AC7BABBFD3391A0C099590F5A5640417B1BA33976678821AF4"
+    },
+    {
+      "bytes": 136,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_51_11/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "DCD639909467AD01BF13C4647DE41B40003A84DD537D1FDDB0EB7049B2FDCCC4"
+    },
+    {
+      "bytes": 130,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_51_11/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "59186B58F4CAC718F6EC6A45636DD58BB4FF796E0E2664864EDAF46E1BC7E440"
+    },
+    {
+      "bytes": 158,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_57_30/CLIPACTIONRECORD on(release).as",
+      "sha256": "6E043FCFB0F2B6D5D772631AE7671E8B6BAB7292A8E463968CD11373D0E66745"
+    },
+    {
+      "bytes": 145,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_57_30/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "F88DDBA55D6B3DD821993014E4C0BA422819E9155FCFBCF731FE759708F55595"
+    },
+    {
+      "bytes": 139,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_57_30/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "56B46544769C8276AF0FB168EB23C976DA5DC446D6633602D0834E1E5CFBCAE8"
+    },
+    {
+      "bytes": 155,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_63_37/CLIPACTIONRECORD on(release).as",
+      "sha256": "ACA7EA962DFAD5286CB8E413DE571CBABD6421142AC902B8913207A7617D8A9E"
+    },
+    {
+      "bytes": 144,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_63_37/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "7331FD05149B6B72428E5EB2729F3D670744283FA2E5472326AC53A24642F4C2"
+    },
+    {
+      "bytes": 138,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_63_37/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "76277698708655DB85C4C44C45B31A4B7FE68F3891B113DCAB59F49E25C7672B"
+    },
+    {
+      "bytes": 52,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_67_42/CLIPACTIONRECORD on(release).as",
+      "sha256": "524406280EE4E41A913CDBE1168548D1B98AD20A26083B48B0185AD5019C78E6"
+    },
+    {
+      "bytes": 140,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_67_42/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "E7F5148B37875D118160B4D30A30D7E909C60DCF5B59621F16E8D2A179983E2C"
+    },
+    {
+      "bytes": 134,
+      "path": "scripts/DefineSprite_69/frame_1/PlaceObject2_67_42/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "2FB0AB96138CD63EB770EE03427013B7DCD90FF6DD857BB18AD0ED29E0A57ED2"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_76/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 32,
+      "path": "scripts/DefineSprite_77/frame_1/DoAction.as",
+      "sha256": "C9AE3D8DD80C2B15ECDECD66042CEEF9BF97BC1AB5E2CF9E85E26D7E0C3869C9"
+    },
+    {
+      "bytes": 1721,
+      "path": "scripts/DefineSprite_77/frame_10/DoAction.as",
+      "sha256": "B755ABB33C0906AAA1A3B20173F8C154F27CA8DF0BB52A4AC5867C40E4C36BF2"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_102/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_102/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 193,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_102/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "ECF909A946E311893203E60B25524ED84EB48BA81E3B0DB572AFE52D9BEAFB28"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_106/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_106/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 193,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_106/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "8FDF7D4FAD6FCB76836F22D70FA357577D04B71A6CA7F43C765388C1842A02A2"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_110/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_110/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_110/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "F746DA914B04A277C8EFF6DDED812E7F7F0D57ADA53DE982E097716F0753A2FD"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_114/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_114/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_114/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "F31B12BD05527E2787A2B1348B20837C01EFBA35B67F7000BA06DC41C3D2F932"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_118/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_118/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_118/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "CBBB177473DFA4F439FA6D2530EDD35AB46CAF058BE2BFB7F6DACF43F2FD79EB"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_122/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_122/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_122/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "3DDB4339C6766470D9C5682779265CD7B790DE9F389381EB3D7B6218C48AD8FD"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_70/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_70/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 191,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_70/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "713AE0767D6CA92ADD9076797B1EAFDB8174E12AE3C5C12DA2C6A5185E30BBE3"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_74/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_74/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 193,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_74/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "F4249365890B1EA39D4FC8BA256F5144605C764A625ABC047D56D86E947A2576"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_78/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_78/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 193,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_78/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "66D42B46510B41C884D3FFA6A97DB895EB69513BC239D0699D96B7441A0DF0FB"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_82/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_82/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_82/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "5A73C106E7457020B0B7DD9DFB2C17BAC1A0674784BBAD2521139A08D0ED5C6A"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_86/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_86/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_86/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "C8A5F3F6D0418975C44EB5A1C932D35585AE9A3B2DFD2EDF72DD998BD6246E3D"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_90/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_90/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_90/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "DC592BF2FD88C64DDEF7E9D5D55E724C2D1FC02F517C73BEF6779A8B60A61358"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_94/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_94/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 194,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_94/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "AB37935E55EEC001A402113990414C5C58D4AC0EFBFA2BA325FB62264B539950"
+    },
+    {
+      "bytes": 50,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_98/CLIPACTIONRECORD on(release).as",
+      "sha256": "E65F0B8B935ECDC1690C66B503A5D057B996E3347939B63DCE14A6E3651488BC"
+    },
+    {
+      "bytes": 160,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_98/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "447926BE65F5D70CE5F25B6A957F269082B1E1F742F0BEC834615B864BE45239"
+    },
+    {
+      "bytes": 191,
+      "path": "scripts/DefineSprite_77/frame_10/PlaceObject2_76_98/CLIPACTIONRECORD onClipEvent(load).as",
+      "sha256": "DBD89F5BE54AE35DF73BAC404EF4CC3F824AEC93C4A96EA8AB54DE361F39DC0F"
+    },
+    {
+      "bytes": 22,
+      "path": "scripts/DefineSprite_77/frame_2/DoAction.as",
+      "sha256": "FA274A1A986D77E0B01EB49A5E522987215A1B1676D9C8F1D838346A2CC701DB"
+    },
+    {
+      "bytes": 849,
+      "path": "scripts/DefineSprite_77/frame_20/DoAction.as",
+      "sha256": "7BE29C3347B4EBF8524D98BDEA82F22738DE16E8C0728E3B7AF2C67ACB808852"
+    },
+    {
+      "bytes": 9,
+      "path": "scripts/DefineSprite_83/frame_1/DoAction.as",
+      "sha256": "3271A793E3F9600314C6B0FACC05023C4F3ED09C116D452966200A5D04735655"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/DefineSprite_99/frame_2/DoAction.as",
+      "sha256": "1DC66E25B1E374F5DF41AA39043F907283CD3044EB8DFF12697EB0AEEBB7BB41"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/DefineSprite_99/frame_3/DoAction.as",
+      "sha256": "1DC66E25B1E374F5DF41AA39043F907283CD3044EB8DFF12697EB0AEEBB7BB41"
+    },
+    {
+      "bytes": 212,
+      "path": "scripts/frame_1/DoAction.as",
+      "sha256": "BDEF6D2E6E0E56D728B0E36E5A97D7AD4353DD40E0CFDF951F45F7E61A8D794C"
+    },
+    {
+      "bytes": 207,
+      "path": "scripts/frame_108/DoAction.as",
+      "sha256": "72ED4473F8F344C94D8F0335A5B0881F8155ED49D6E924B947D960B94814E0D8"
+    },
+    {
+      "bytes": 1671,
+      "path": "scripts/frame_133/DoAction.as",
+      "sha256": "7F6A57C7D5CE18DE957B61FB327ECC6E2AD27EC8AF3D723B45FB254895B9F80D"
+    },
+    {
+      "bytes": 61,
+      "path": "scripts/frame_148/DoAction.as",
+      "sha256": "E67B8A31860BD4772AA38BE18A9BD318F8FC35EAFA1DF87EC5F1558DF1174C54"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/frame_166/PlaceObject2_77_19/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "08A9E3B4125E2F91756214CDD3C9682547FE588D7061604E07418B4525E426DE"
+    },
+    {
+      "bytes": 153,
+      "path": "scripts/frame_166/PlaceObject3_34_15/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "0738C2283B6586AB30E938DF26D682BE4DA98C7F8A603F292433D2BCCDBAE34D"
+    },
+    {
+      "bytes": 19,
+      "path": "scripts/frame_175/DoAction.as",
+      "sha256": "20A66CE88610C564D46B6D0985F9D58D987E9F50EAF50D2E30DB936214C76DCF"
+    },
+    {
+      "bytes": 1920,
+      "path": "scripts/frame_186/DoAction.as",
+      "sha256": "9EAB504F2727352B29622D155C89975145F81BC675B35E6B983CFA9A2BEE9EFE"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/frame_186/PlaceObject2_77_58/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "08A9E3B4125E2F91756214CDD3C9682547FE588D7061604E07418B4525E426DE"
+    },
+    {
+      "bytes": 890,
+      "path": "scripts/frame_187/DoAction.as",
+      "sha256": "16382E220C540C970975933172C2362185097FC0627F87236AEE3A2B91409292"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/frame_187/PlaceObject2_77_28/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "08A9E3B4125E2F91756214CDD3C9682547FE588D7061604E07418B4525E426DE"
+    },
+    {
+      "bytes": 299,
+      "path": "scripts/frame_188/DoAction.as",
+      "sha256": "0BD64027E88FF3C8ABF440B81F0B09BEE1308B95DB2C51D5490FADC5D648F269"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/frame_188/PlaceObject2_77_22/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "08A9E3B4125E2F91756214CDD3C9682547FE588D7061604E07418B4525E426DE"
+    },
+    {
+      "bytes": 403,
+      "path": "scripts/frame_189/DoAction.as",
+      "sha256": "35B2777C878FA845122762222566B981BA29ACAE883AC9BE45319C1A6477C5AB"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/frame_189/PlaceObject2_77_18/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "08A9E3B4125E2F91756214CDD3C9682547FE588D7061604E07418B4525E426DE"
+    },
+    {
+      "bytes": 2053,
+      "path": "scripts/frame_190/DoAction.as",
+      "sha256": "AD3D7A43425C6D9F31AF7C93B1DB3713C902BA511C536D07C04EEA07BE3040B6"
+    },
+    {
+      "bytes": 142,
+      "path": "scripts/frame_190/PlaceObject2_512_1157/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "95C31E16275FBCA9D4FB5A575AA139C734DAE1BA63B0D5793AB37A6E4A3201AF"
+    },
+    {
+      "bytes": 2910,
+      "path": "scripts/frame_191/DoAction.as",
+      "sha256": "D0D0B5949EB5DEF3A98E89B521629931EC77AE82232B8C2DF085753A1862EE83"
+    },
+    {
+      "bytes": 79,
+      "path": "scripts/frame_191/PlaceObject2_77_69/CLIPACTIONRECORD onClipEvent(enterFrame).as",
+      "sha256": "08A9E3B4125E2F91756214CDD3C9682547FE588D7061604E07418B4525E426DE"
+    },
+    {
+      "bytes": 56,
+      "path": "scripts/frame_2/DoAction.as",
+      "sha256": "DC1520B2C9E67B7A534B4D5321DCFD5D8B515874597625A25BE68935354BC1A6"
+    },
+    {
+      "bytes": 333,
+      "path": "scripts/frame_3/DoAction.as",
+      "sha256": "2FE76CFA97F4A88D914DE7D95B7D4A4F4CCEE8460BEE00F7D478D79793CCF53E"
+    }
+  ],
+  "passed": true
+}
