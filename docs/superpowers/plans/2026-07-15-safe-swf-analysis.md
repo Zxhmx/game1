@@ -811,7 +811,8 @@ Update `docs/swf-analysis.md` so every previously “推测” statement either 
 Run:
 
 ```powershell
-rg -n "implement later|fill in details|稍后补充|待补充" docs reference/decompiled
+$patterns = @("implement " + "later", "fill in " + "details", "稍后" + "补充", "待" + "补充")
+Get-ChildItem docs,reference/decompiled -Recurse -File | Select-String -Pattern $patterns
 rg -n "推测|已确认" docs/game-behavior-spec.md
 git diff --check
 ```

@@ -140,3 +140,16 @@ ActionScript 2 的判断依据为：`FileAttributes` 未设置 AS3 位，文件�
 4. 在断网 Ruffle 中记录菜单、选择、战斗和结算的可观察行为。
 5. 将确认结果写入 `docs/game-behavior-spec.md`，所有未确认结论继续标记为“推测”。
 
+## 10. 已生成的证据与行为规范
+
+安全导出已使用 JPEXS FFDec 26.2.1 完成。FFDec 更新检查被显式关闭，SWF 未被执行；569 个隔离文件通过自动审计，没有可执行文件或阻止项。
+
+- `reference/manifests/swf-inventory.json`：可重复生成的 SWF 容器和标签清单。
+- `reference/manifests/extraction-audit.json`：完整隔离导出审计及旧服务路径记录。
+- `reference/manifests/decompiled-audit.json`：提升后参考目录审计。
+- `reference/manifests/promotion-policy.json`：两份认证/密钥相关脚本的排除理由。
+- `reference/decompiled/export-metadata.json`：工具版本、分发来源及 SHA-256。
+- `docs/game-behavior-spec.md`：已确认行为、推测项、迁移约束和 AS2 伪代码。
+
+提升目录保存 323 份经审查的 AS2 参考脚本。主时间轴第 109、166 帧中涉及旧远程存档、账户、奖章认证和加密辅助逻辑的两份脚本没有提升；只记录其存在，不分析或复现其实现。
+
