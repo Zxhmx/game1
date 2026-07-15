@@ -634,7 +634,7 @@ Write-Output "Export passed audit and remains in quarantine: $target"
 Run:
 
 ```powershell
-powershell -NoProfile -File tools/export_with_ffdec.ps1 -FfdecJar missing.jar -SwfPath "E:\山门未开_游戏前期规划整理_render\SuperAttack(超能力战士) right.swf"
+powershell -NoProfile -ExecutionPolicy Bypass -File tools/export_with_ffdec.ps1 -FfdecJar missing.jar -SwfPath "E:\山门未开_游戏前期规划整理_render\SuperAttack(超能力战士) right.swf"
 ```
 
 Expected: non-zero exit with `Cannot find path` before Java is invoked.
@@ -697,7 +697,7 @@ Expected: the JSON contains the locally observed FFDec version and SHA-256. Do n
 Run only after disconnecting the machine from the network:
 
 ```powershell
-powershell -NoProfile -File tools/export_with_ffdec.ps1 -FfdecJar "C:\Tools\ffdec\ffdec.jar" -SwfPath "E:\山门未开_游戏前期规划整理_render\SuperAttack(超能力战士) right.swf"
+powershell -NoProfile -ExecutionPolicy Bypass -File tools/export_with_ffdec.ps1 -FfdecJar "C:\Tools\ffdec\ffdec.jar" -SwfPath "E:\山门未开_游戏前期规划整理_render\SuperAttack(超能力战士) right.swf"
 ```
 
 Expected: FFDec exits successfully and the wrapper reports that the export passed audit. If the audit fails, keep every file quarantined and stop this task.
