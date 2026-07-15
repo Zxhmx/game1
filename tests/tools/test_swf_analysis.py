@@ -1,8 +1,12 @@
+import hashlib
+import json
+import os
 import struct
+import tempfile
 import unittest
 import zlib
 
-from tools.swf_analysis import SwfError, parse_swf
+from tools.swf_analysis import SwfError, analyze_file, parse_swf
 
 
 def minimal_fws(signature=b"FWS"):
@@ -59,6 +63,21 @@ class TagTests(unittest.TestCase):
     def test_detects_as2_from_doaction_without_doabc(self):
         result = parse_swf(swf_with_tags([tag(12, b"\x00"), tag(0)]))
         self.assertEqual(result["actionscript_version"], 2)
+
+
+class ManifestTests(unittest.TestCase):
+    def test_analyze_file_writes_hash_without_source_path(self):
+        raw = swf_with_tags([tag(0)])
+        with tempfile.TemporaryDirectory() as folder:
+            source = os.path.join(folder, "owned.swf")
+            output = os.path.join(folder, "manifest.json")
+            with open(source, "wb") as handle:
+                handle.write(raw)
+            analyze_file(source, output)
+            with open(output, "r", encoding="utf-8") as handle:
+                manifest = json.load(handle)
+        self.assertEqual(manifest["sha256"], hashlib.sha256(raw).hexdigest().upper())
+        self.assertNotIn("source_path", manifest)
 
 
 if __name__ == "__main__":

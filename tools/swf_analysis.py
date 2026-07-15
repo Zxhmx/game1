@@ -1,4 +1,8 @@
+import argparse
 import collections
+import hashlib
+import json
+import os
 import re
 import struct
 import zlib
@@ -133,3 +137,31 @@ def parse_swf(raw):
     }
     result.update(_inventory(data, position + 4))
     return result
+
+
+def analyze_file(source, output):
+    with open(source, "rb") as handle:
+        raw = handle.read()
+    result = parse_swf(raw)
+    result["sha256"] = hashlib.sha256(raw).hexdigest().upper()
+    result["source_name"] = os.path.basename(source)
+    parent = os.path.dirname(os.path.abspath(output))
+    if not os.path.isdir(parent):
+        os.makedirs(parent)
+    with open(output, "w", encoding="utf-8", newline="\n") as handle:
+        json.dump(result, handle, ensure_ascii=False, indent=2, sort_keys=True)
+        handle.write("\n")
+    return result
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Statically inventory an SWF without executing it")
+    parser.add_argument("source")
+    parser.add_argument("output")
+    args = parser.parse_args(argv)
+    analyze_file(args.source, args.output)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
