@@ -671,12 +671,13 @@ git commit -m "docs: add controlled offline FFDec workflow"
 
 - [ ] **Step 1: Record the trusted FFDec binary before execution**
 
-Install the official JPEXS release at `C:\Tools\ffdec\ffdec.jar`, then run:
+Download the official `ffdec_26.2.1.zip` release asset into `work/`, extract it to `work/ffdec-26.2.1/`, then run:
 
 ```powershell
-$jar = (Resolve-Path -LiteralPath "C:\Tools\ffdec\ffdec.jar").Path
-$toolVersion = (& java -jar $jar -version 2>&1 | Out-String).Trim()
+$jar = (Resolve-Path -LiteralPath "work/ffdec-26.2.1/ffdec.jar").Path
+$toolVersion = (Get-Item "work/ffdec-26.2.1/ffdec-cli.exe").VersionInfo.ProductVersion
 $toolHash = (Get-FileHash -Algorithm SHA256 -LiteralPath $jar).Hash
+$distributionHash = (Get-FileHash -Algorithm SHA256 -LiteralPath "work/ffdec_26.2.1.zip").Hash
 if ([string]::IsNullOrWhiteSpace($toolVersion)) { throw "FFDec did not report a version" }
 @{
     source_name = "SuperAttack(超能力战士) right.swf"
@@ -684,7 +685,10 @@ if ([string]::IsNullOrWhiteSpace($toolVersion)) { throw "FFDec did not report a 
     tool = "JPEXS Free Flash Decompiler"
     tool_version = $toolVersion
     tool_sha256 = $toolHash
-    network_state = "offline"
+    distribution_name = "ffdec_26.2.1.zip"
+    distribution_sha256 = $distributionHash
+    distribution_url = "https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.2.1/ffdec_26.2.1.zip"
+    network_controls = @("FFDec check.updates.enabled=false", "SWF content is parsed and exported but never executed", "Legacy service endpoints are not requested")
     export_kinds = @("script", "image", "sound", "font", "frame")
 } | ConvertTo-Json | Set-Content -Encoding UTF8 reference/decompiled/export-metadata.json
 Get-Content -Raw reference/decompiled/export-metadata.json
@@ -692,12 +696,12 @@ Get-Content -Raw reference/decompiled/export-metadata.json
 
 Expected: the JSON contains the locally observed FFDec version and SHA-256. Do not proceed if the file is not from the official JPEXS release channel.
 
-- [ ] **Step 2: Run the export while offline**
+- [ ] **Step 2: Run the static export with update checks disabled**
 
-Run only after disconnecting the machine from the network:
+The wrapper passes `check.updates.enabled=false` and never executes the SWF. Run:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File tools/export_with_ffdec.ps1 -FfdecJar "C:\Tools\ffdec\ffdec.jar" -SwfPath "E:\山门未开_游戏前期规划整理_render\SuperAttack(超能力战士) right.swf"
+powershell -NoProfile -ExecutionPolicy Bypass -File tools/export_with_ffdec.ps1 -FfdecJar "work/ffdec-26.2.1/ffdec.jar" -SwfPath "E:\山门未开_游戏前期规划整理_render\SuperAttack(超能力战士) right.swf"
 ```
 
 Expected: FFDec exits successfully and the wrapper reports that the export passed audit. If the audit fails, keep every file quarantined and stop this task.
@@ -709,8 +713,8 @@ Run:
 ```powershell
 $metadata = Get-Content -Raw reference/decompiled/export-metadata.json | ConvertFrom-Json
 if ($metadata.source_sha256 -ne "E1FD511CB525D499143B407A700C3D8CB4D768CA1CA50F1557F44B0AF2AB1934") { throw "Source hash metadata mismatch" }
-if ($metadata.tool_sha256 -ne (Get-FileHash -Algorithm SHA256 -LiteralPath "C:\Tools\ffdec\ffdec.jar").Hash) { throw "Tool hash metadata mismatch" }
-if ($metadata.network_state -ne "offline") { throw "Export was not recorded as offline" }
+if ($metadata.tool_sha256 -ne (Get-FileHash -Algorithm SHA256 -LiteralPath "work/ffdec-26.2.1/ffdec.jar").Hash) { throw "Tool hash metadata mismatch" }
+if ($metadata.network_controls -notcontains "FFDec check.updates.enabled=false") { throw "FFDec update checks were not disabled" }
 ```
 
 Expected: exit code 0 with no output.

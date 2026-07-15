@@ -1,0 +1,1 @@
+_root.paused = true;
